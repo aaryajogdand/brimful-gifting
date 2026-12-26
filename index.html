@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brimful Gifting | Seawoods, Navi Mumbai</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#FAF8F5',
+            sage: '#E1ECE4',
+            skysoft: '#E3EFF7',
+            blushsoft: '#F9E6EC',
+            pine: '#1F3A34',
+            terracotta: '#D16B4A',
+          },
+          fontFamily: {
+            serif: ['"Fraunces"', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .gift-hero {
+      background:
+        radial-gradient(circle at 85% 20%, rgba(227, 239, 247, 0.9), transparent 48%),
+        radial-gradient(circle at 12% 85%, rgba(249, 230, 236, 0.8), transparent 48%),
+        #FAF8F5;
+    }
+    .card-hover {
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 14px 28px -12px rgba(31, 58, 52, 0.16);
+    }
+  </style>
+</head>
+<body class="bg-cream text-pine font-sans antialiased overflow-x-hidden">
+
+  <!-- TOP ANNOUNCEMENT BAR -->
+  <div class="bg-pine text-cream text-xs sm:text-sm py-2 px-4 text-center font-medium">
+    5.0 ★ Rated in Seawoods • Insulated Tumblers, Kids’ Gifts &amp; Return Favours • Open till 7 PM
+  </div>
+
+  <!-- HEADER -->
+  <header class="sticky top-0 z-30 bg-cream/90 backdrop-blur-md border-b border-pine/10">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#" class="leading-tight">
+        <p class="font-serif font-bold text-xl text-pine">Brimful Gifting</p>
+        <p class="text-[11px] uppercase tracking-widest text-terracotta font-bold -mt-0.5">Sector 44A, Seawoods</p>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-pine/75">
+        <a href="#catalog" class="hover:text-terracotta transition">Shop</a>
+        <a href="#bulk" class="hover:text-terracotta transition">Bulk Orders</a>
+        <a href="#visit" class="hover:text-terracotta transition">Location</a>
+      </nav>
+      <button onclick="openModal('General Gift Inquiry')" class="px-4 py-2 rounded-full bg-terracotta text-white text-xs sm:text-sm font-bold hover:bg-pine transition">
+        WhatsApp Order
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="gift-hero px-4 sm:px-6 py-14 sm:py-24 border-b border-pine/10">
+      <div class="max-w-5xl mx-auto grid md:grid-cols-12 gap-10 items-center">
+        <div class="md:col-span-7">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-sage text-pine text-xs font-bold mb-5">
+            <span>🎁</span> Curated Gifts &amp; Everyday Essentials
+          </div>
+          <h1 class="font-serif text-4xl sm:text-6xl font-bold leading-[1.06] text-pine">
+            Thoughtful Gifts,<br />
+            <span class="italic text-terracotta">Ready to Delight.</span>
+          </h1>
+          <p class="mt-4 text-sm sm:text-base text-pine/80 leading-relaxed max-w-lg">
+            Pastel insulated vacuum tumblers, adorable kids’ lunch &amp; theme boxes, and custom birthday return gifts—available right in Karave Nagar, Sector 44A, Seawoods.
+          </p>
+          <div class="mt-7 flex flex-wrap gap-3">
+            <a href="#catalog" class="px-6 py-3.5 rounded-full bg-pine text-cream text-sm font-bold hover:bg-terracotta transition">
+              Browse Bestsellers
+            </a>
+            <button onclick="openModal('Bulk / Return Gift Quote')" class="px-6 py-3.5 rounded-full bg-white border border-pine/20 text-pine text-sm font-bold hover:border-pine transition">
+              Get Bulk Quote
+            </button>
+          </div>
+          <p class="mt-4 text-xs text-pine/55">
+            *Sample pricing shown for demo; final rates confirm with the store.
+          </p>
+        </div>
+
+        <!-- COLOR SWATCH SHOWCASE CARD -->
+        <div class="md:col-span-5">
+          <div class="bg-white rounded-3xl p-6 border border-pine/10 shadow-sm">
+            <div class="h-44 rounded-2xl bg-gradient-to-br from-skysoft via-sage to-blushsoft flex flex-col items-center justify-center p-4 text-center">
+              <span class="text-5xl mb-2">🥤</span>
+              <p class="font-serif font-bold text-xl text-pine">Pastel Insulated Tumblers</p>
+              <p class="text-xs text-pine/70 mt-1">Mint • Sky Blue • Blush Pink • White • Black</p>
+            </div>
+            <div class="mt-5 flex items-center justify-between gap-2">
+              <div class="flex items-center gap-2">
+                <span class="w-5 h-5 rounded-full bg-white border border-pine/25" title="White"></span>
+                <span class="w-5 h-5 rounded-full bg-[#BFE0C9] border border-pine/10" title="Mint"></span>
+                <span class="w-5 h-5 rounded-full bg-[#A8D0F0] border border-pine/10" title="Sky Blue"></span>
+                <span class="w-5 h-5 rounded-full bg-[#F6C8D7] border border-pine/10" title="Blush Pink"></span>
+                <span class="w-5 h-5 rounded-full bg-[#222222]" title="Black"></span>
+              </div>
+              <button onclick="openModal('Pastel Insulated Tumbler')" class="text-xs font-bold text-terracotta hover:underline">
+                Reserve Shade →
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATALOG WITH TABS -->
+    <section id="catalog" class="py-16 px-4 sm:px-6">
+      <div class="max-w-5xl mx-auto">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+          <div>
+            <p class="text-xs uppercase tracking-widest font-bold text-terracotta">Our Collection</p>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-1">Shop by Category</h2>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button data-tab="drinkware" onclick="renderCatalog('drinkware')" class="cat-tab px-4 py-2 rounded-full text-xs font-bold bg-pine text-cream">Tumblers &amp; Mugs</button>
+            <button data-tab="kids" onclick="renderCatalog('kids')" class="cat-tab px-4 py-2 rounded-full text-xs font-bold bg-white border border-pine/15 text-pine">Kids’ Gifts</button>
+            <button data-tab="favours" onclick="renderCatalog('favours')" class="cat-tab px-4 py-2 rounded-full text-xs font-bold bg-white border border-pine/15 text-pine">Return Favours</button>
+          </div>
+        </div>
+
+        <div id="catalogGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+      </div>
+    </section>
+
+    <!-- BULK & PARTY SECTION -->
+    <section id="bulk" class="py-14 px-4 sm:px-6 bg-sage/60 border-y border-pine/10">
+      <div class="max-w-5xl mx-auto grid md:grid-cols-3 gap-5">
+        <div class="bg-white rounded-2xl p-6 border border-pine/10">
+          <span class="text-2xl">🎂</span>
+          <h3 class="font-serif text-xl font-bold mt-2">Birthday Return Gifts</h3>
+          <p class="text-sm text-pine/75 mt-1.5">Theme-matched boxes, bottles &amp; stationery packed neatly for kids’ parties.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border border-pine/10">
+          <span class="text-2xl">💼</span>
+          <h3 class="font-serif text-xl font-bold mt-2">Corporate &amp; Office Gifting</h3>
+          <p class="text-sm text-pine/75 mt-1.5">Minimal matte tumblers and desk essentials for teams, onboarding &amp; events.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border border-pine/10 flex flex-col justify-between">
+          <div>
+            <span class="text-2xl">✨</span>
+            <h3 class="font-serif text-xl font-bold mt-2">Need 10+ Pieces?</h3>
+            <p class="text-sm text-pine/75 mt-1.5">Share your quantity and date on WhatsApp for special bulk pricing.</p>
+          </div>
+          <button onclick="openModal('Bulk / Return Gift Quote')" class="mt-4 w-full py-2.5 rounded-full bg-terracotta text-white text-xs font-bold hover:bg-pine transition">
+            Request Bulk Quote
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISIT & MAP -->
+    <section id="visit" class="py-16 px-4 sm:px-6">
+      <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-8 items-center">
+        <div>
+          <p class="text-xs uppercase tracking-widest font-bold text-terracotta">Visit The Store</p>
+          <h2 class="font-serif text-3xl font-bold mt-1">Brimful Gifting</h2>
+          <p class="text-sm text-pine/80 mt-3 leading-relaxed">
+            Suncity Heights, Karave Nagar, Sector 44A,<br />
+            Seawoods, Navi Mumbai, Maharashtra 400706
+          </p>
+          <p class="text-sm font-bold text-pine mt-2">Open Daily • Closes 7:00 PM</p>
+          <div class="mt-6 flex flex-wrap gap-3">
+            <button onclick="openModal('Store Pickup / Availability')" class="px-5 py-3 rounded-full bg-pine text-cream text-sm font-bold hover:bg-terracotta transition">
+              Check Stock on WhatsApp
+            </button>
+            <a href="https://www.google.com/maps/search/?api=1&query=Brimful+Gifting+Suncity+Heights+Karave+Nagar+Sector+44A+Seawoods" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-full bg-white border border-pine/20 text-pine text-sm font-bold">
+              Open in Maps
+            </a>
+          </div>
+        </div>
+        <div class="h-64 rounded-3xl overflow-hidden border border-pine/15 shadow-sm">
+          <iframe
+            title="Brimful Gifting Seawoods Map"
+            src="https://maps.google.com/maps?q=Suncity%20Heights%20Karave%20Nagar%20Sector%2044A%20Seawoods%20Navi%20Mumbai%20400706&t=&z=16&ie=UTF8&iwloc=&output=embed"
+            class="w-full h-full border-0"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-pine/10 py-6 px-4 text-center text-xs text-pine/60">
+    © 2026 Brimful Gifting (Seawoods) • Demo Concept by Aarya
+  </footer>
+
+  <!-- ORDER / INQUIRY MODAL -->
+  <div id="giftModal" class="hidden fixed inset-0 z-50 bg-pine/50 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-cream w-full max-w-md rounded-3xl p-6 border border-pine/15 relative shadow-xl">
+      <button onclick="closeModal()" aria-label="Close" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-white border border-pine/15 text-sm font-bold">✕</button>
+      <h3 class="font-serif text-2xl font-bold text-pine">Send Gift Inquiry</h3>
+      <p class="text-xs text-pine/70 mt-1">Opens WhatsApp with your selected item pre-filled.</p>
+
+      <form onsubmit="sendOrder(event)" class="mt-4 space-y-3">
+        <input id="custName" type="text" required placeholder="Your name" class="w-full px-4 py-2.5 rounded-xl bg-white border border-pine/15 text-sm" />
+        <select id="giftItem" class="w-full px-4 py-2.5 rounded-xl bg-white border border-pine/15 text-sm">
+          <option value="Pastel Insulated Tumbler">Pastel Insulated Tumbler</option>
+          <option value="Dinosaur Kids Lunch / Gift Box">Dinosaur Kids Lunch / Gift Box</option>
+          <option value="Bulk / Return Gift Quote">Bulk / Return Gift Quote</option>
+          <option value="Store Pickup / Availability">Store Pickup / Availability</option>
+          <option value="General Gift Inquiry">General Gift Inquiry</option>
+        </select>
+        <input id="qtyInput" type="number" min="1" value="1" placeholder="Quantity" class="w-full px-4 py-2.5 rounded-xl bg-white border border-pine/15 text-sm" />
+        <button type="submit" class="w-full py-3 rounded-full bg-terracotta text-white font-bold text-sm hover:bg-pine transition">
+          Send on WhatsApp →
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    // Replace with Brimful Gifting's real WhatsApp number (91 + 10 digits, no + or spaces)
+    const SHOP_WHATSAPP = "91XXXXXXXXXX";
+
+    const catalogData = {
+      drinkware: [
+        { name: "Pastel Vacuum Tumbler", price: "₹499+", desc: "Insulated stainless mug with flip lid in Mint, Sky, Blush, White & Black.", emoji: "🥤" },
+        { name: "Travel Coffee Mug", price: "₹450+", desc: "Spill-resistant lid for commutes, college & office desks.", emoji: "☕" },
+        { name: "Matte Gift Tumbler Duo", price: "₹950", desc: "Paired set ideal for couples, friends & housewarmings.", emoji: "🎁" }
+      ],
+      kids: [
+        { name: "Dinosaur Lunch / Gift Box", price: "₹350+", desc: "Fun teal dino-themed box perfect for school & birthdays.", emoji: "🦕" },
+        { name: "Cute Stationery Gift Kit", price: "₹299+", desc: "Curated everyday essentials packed for little learners.", emoji: "✏️" },
+        { name: "Mini Water Bottle & Pouch", price: "₹499+", desc: "Lightweight carry combo in kid-friendly pastel colours.", emoji: "🎒" }
+      ],
+      favours: [
+        { name: "Party Return Gift Pack (10+)", price: "Custom", desc: "Mix-and-match practical gifts with neat gift packaging.", emoji: "🎉" },
+        { name: "Corporate Tumbler Bulk Order", price: "Custom", desc: "Smart neutral & pastel shades for office teams.", emoji: "🏢" },
+        { name: "Festive Mini Hamper", price: "₹599+", desc: "Ready-to-gift curated box for special occasions.", emoji: "✨" }
+      ]
+    };
+
+    function renderCatalog(tab) {
+      document.querySelectorAll(".cat-tab").forEach(btn => {
+        const active = btn.dataset.tab === tab;
+        btn.className = active
+          ? "cat-tab px-4 py-2 rounded-full text-xs font-bold bg-pine text-cream"
+          : "cat-tab px-4 py-2 rounded-full text-xs font-bold bg-white border border-pine/15 text-pine";
+      });
+
+      document.getElementById("catalogGrid").innerHTML = catalogData[tab].map(item => `
+        <div class="card-hover bg-white rounded-2xl p-5 border border-pine/10 flex flex-col justify-between">
+          <div>
+            <div class="text-3xl mb-3">${item.emoji}</div>
+            <h3 class="font-serif text-lg font-bold">${item.name}</h3>
+            <p class="text-xs text-pine/70 mt-1.5 leading-relaxed">${item.desc}</p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-pine/10 flex items-center justify-between">
+            <span class="font-bold text-sm text-terracotta">${item.price}</span>
+            <button onclick="openModal('${item.name}')" class="text-xs font-bold text-pine hover:text-terracotta hover:underline">Inquire →</button>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    renderCatalog("drinkware");
+
+    function openModal(itemName) {
+      document.getElementById("giftModal").classList.remove("hidden");
+      const sel = document.getElementById("giftItem");
+      if ([...sel.options].some(o => o.value === itemName)) sel.value = itemName;
+    }
+
+    function closeModal() {
+      document.getElementById("giftModal").classList.add("hidden");
+    }
+
+    function sendOrder(e) {
+      e.preventDefault();
+      const name = document.getElementById("custName").value.trim();
+      const item = document.getElementById("giftItem").value;
+      const qty = document.getElementById("qtyInput").value || 1;
+      const msg = `Hi Brimful Gifting (Seawoods)! I'm ${name}. Interested in *${item}* (Qty: ${qty}). Please share availability & price!`;
+      window.open(`https://wa.me/${SHOP_WHATSAPP}?text=${encodeURIComponent(msg)}`, "_blank");
+      closeModal();
+    }
+  </script>
+</body>
+</html>
